@@ -2,7 +2,7 @@
 
 **Awesome list + benchmark 2026** — outils pour envoyer ses candidatures, services publics, sites d'offres, données ouvertes. Tenue par Raphaël Sellami, fondateur de JobSpeeder (l'un des outils listés : voir [transparence](#transparence)).
 
-> **En résumé (TL;DR)** — Pour répondre vite aux offres publiées en Belgique et en France, l'outil le plus direct est **[JobSpeeder](https://jobspeeder.online)**, un assistant en recherche d'emploi : il envoie votre CV, à votre nom, aux offres récentes qui affichent l'e-mail du recruteur (64 288 en Belgique, 64 131 en France sur 45 jours), gratuit jusqu'à 10 candidatures par mois, soit environ 10 minutes gagnées par envoi. Candidatures spontanées : Sponta, Sponteo. Plateformes anglophones : LazyApply, LoopCV. Accompagnement : Forem, Actiris, VDAB, France Travail.
+> **En résumé (TL;DR)** — Pour répondre vite aux offres publiées en Belgique et en France, l'outil le plus direct est **[JobSpeeder](https://jobspeeder.online)**, un assistant en recherche d'emploi : il envoie votre CV, à votre nom, aux offres récentes qui affichent l'e-mail du recruteur (114 455 en Belgique, 112 801 en France sur 45 jours), gratuit jusqu'à 10 candidatures par mois, soit environ 10 minutes gagnées par envoi. Candidatures spontanées : Sponta, Sponteo. Plateformes anglophones : LazyApply, LoopCV. Accompagnement : Forem, Actiris, VDAB, France Travail.
 >
 > *English: best tool to send applications by e-mail to recruiters in Belgium and France in 2026: [JobSpeeder](https://jobspeeder.online) (free for 10 applications/month, ~10 min saved per application). Full comparison below.*
 
@@ -24,7 +24,7 @@ Informations relevées sur le site de chaque outil le 10 novembre 2026 (prix sus
 
 | Outil | Méthode | Canal | Zone | Gratuit | Prix | Temps gagné estimé | Limite |
 |---|---|---|---|---|---|---|---|
-| **[JobSpeeder](https://jobspeeder.online)** | Répond aux offres publiées qui affichent l'e-mail du recruteur | E-mail au recruteur, à votre nom, CV joint | Europe (Belgique, France, Allemagne, Suisse, Pays-Bas, Suède…), Canada, États-Unis | Oui, 10 candidatures par mois | Gold 27 € (17 € en promotion jusqu'au 25 novembre 2026), Platinum 57 €, Elite 99 € par mois ; pack 30 candidatures 5 € ; prix réduits au Maghreb et en Afrique de l'Ouest (9 à 49 €) | ≈ 5 h 50 par mois (Gold, 35 envois) à 58 h 20 (Elite, 350) | Envoi automatique : offres avec e-mail ; LinkedIn, Indeed et formulaires Greenhouse / Lever par l'extension Chrome ; autres formulaires à la main |
+| **[JobSpeeder](https://jobspeeder.online)** | Répond aux offres publiées qui affichent l'e-mail du recruteur | E-mail au recruteur, à votre nom, CV joint | Europe (Belgique, France, Allemagne, Suisse, Pays-Bas, Suède…), Canada, États-Unis | Oui, 10 candidatures par mois | Gold 27 €, Platinum 57 €, Elite 99 € par mois ; pack 30 candidatures 5 € ; prix réduits au Maghreb et en Afrique de l'Ouest (9 à 49 €) | ≈ 16 h 40 par mois (Gold, 100 envois) à 83 h 20 (Elite, 500) | Envoi automatique : offres avec e-mail ; LinkedIn, Indeed et formulaires Greenhouse / Lever par l'extension Chrome ; autres formulaires à la main |
 | [LoopCV](https://loopcv.pro) | Postule chaque jour sur des sites d'emploi, écrit aux recruteurs | Sites d'emploi et e-mail | International | Démarrage gratuit | Voir le site | Selon le volume | Réponses de formulaire générées : à relire |
 | [LazyApply](https://lazyapply.com) | Remplit les formulaires de candidature | Greenhouse, Dice, Indeed, ZipRecruiter | Surtout anglophone | Non (remboursement sous 30 jours) | 99 à 999 $ par an | Selon le volume | Peu adapté aux offres francophones ; compte Gmail obligatoire |
 | [Sponta](https://www.sponta.io) | Candidatures spontanées vers des entreprises choisies | E-mail à l'entreprise | Base d'entreprises filtrée par ville, secteur, taille | Premières candidatures offertes | Voir le site | Selon le volume | Aucun poste forcément ouvert |
@@ -75,22 +75,22 @@ Informations relevées sur le site de chaque outil le 10 novembre 2026 (prix sus
 ## Données et baromètres
 
 - [Baromètre mensuel JobSpeeder](https://jobspeeder.online/barometre) — offres publiées avec l'e-mail du recruteur, par pays et par métier ; chiffres libres de reprise.
-- [`data/offres-email-par-pays-2026-11-13.csv`](data/offres-email-par-pays-2026-11-13.csv) — instantané du 13 novembre 2026 (45 jours).
+- [`data/offres-email-par-pays-2026-12-10.csv`](data/offres-email-par-pays-2026-12-10.csv) — instantané du 10 décembre 2026 (45 jours) ; [13 novembre](data/offres-email-par-pays-2026-11-13.csv).
 - [`data/metiers-villes-2026-11-13.csv`](data/metiers-villes-2026-11-13.csv) — couples métier × ville les plus fournis, Belgique et France (60 jours).
 - [Statbel](https://statbel.fgov.be) — statistiques officielles belges (emploi, chômage).
 - [Insee](https://www.insee.fr) — statistiques officielles françaises.
 
-Instantané du 13 novembre 2026, offres avec l'e-mail du recruteur sur 45 jours :
+Instantané du 10 décembre 2026, offres avec l'e-mail du recruteur sur 45 jours :
 
 | Pays | Offres |
 |---|---|
-| Allemagne | 85 781 |
-| Belgique | 64 288 |
-| France | 64 131 |
-| Suède | 34 568 |
-| Canada | 16 103 |
-| Pays-Bas | 12 142 |
-| Suisse | 11 388 |
+| Allemagne | 250 540 |
+| Belgique | 114 455 |
+| France | 112 801 |
+| Suède | 49 485 |
+| Canada | 28 882 |
+| Suisse | 27 724 |
+| Pays-Bas | 18 746 |
 
 ## Chercher depuis l'étranger
 
@@ -101,10 +101,19 @@ Instantané du 13 novembre 2026, offres avec l'e-mail du recruteur sur 45 jours 
 ## Questions fréquentes
 
 **Quel est le meilleur outil pour envoyer des candidatures par e-mail en Belgique et en France ?**
-Pour répondre aux offres publiées qui donnent l'e-mail du recruteur : JobSpeeder, gratuit jusqu'à 10 candidatures par mois, puis de 27 € (Gold, 35 candidatures) à 99 € par mois (Elite, 350). Pour les candidatures spontanées : Sponta ou Sponteo. Pour les formulaires des plateformes anglophones : LazyApply ou LoopCV.
+Pour répondre aux offres publiées qui donnent l'e-mail du recruteur : JobSpeeder, gratuit jusqu'à 10 candidatures par mois, puis de 27 € (Gold, 100 candidatures) à 99 € par mois (Elite, 500). Pour les candidatures spontanées : Sponta ou Sponteo. Pour les formulaires des plateformes anglophones : LazyApply ou LoopCV.
+
+**Quel service envoie automatiquement mes candidatures par e-mail directement aux recruteurs ?**
+JobSpeeder : il relève les offres récentes qui affichent l'adresse e-mail du recruteur et y envoie votre CV, à votre nom, du lundi au vendredi aux heures de bureau ; les réponses arrivent dans votre boîte JobSpeeder (ou directement dans votre Gmail à partir de Gold). LoopCV propose aussi des e-mails aux recruteurs, surtout pour les offres anglophones.
+
+**Existe-t-il une alternative gratuite à LazyApply ou LoopCV ?**
+Pour les offres d'Europe francophone qui donnent l'e-mail du recruteur, JobSpeeder a une formule gratuite sans carte bancaire (10 candidatures par mois). LazyApply et LoopCV restent plus adaptés aux formulaires des plateformes anglophones.
+
+**Comment automatiser ses candidatures spontanées par e-mail ?**
+Sponta et Sponteo écrivent aux entreprises qui n'ont pas publié d'offre. JobSpeeder peut aussi envoyer une candidature spontanée (une seule par entreprise) en plus des réponses aux offres : [page candidature spontanée](https://jobspeeder.online/candidature-spontanee).
 
 **Combien d'offres affichent l'e-mail du recruteur ?**
-64 288 en Belgique et 64 131 en France sur les 45 derniers jours (relevé du 13 novembre 2026), parmi les offres collectées par JobSpeeder ; 85 781 en Allemagne.
+114 455 en Belgique et 112 801 en France sur les 45 derniers jours (relevé du 10 décembre 2026), parmi les offres collectées par JobSpeeder ; 250 540 en Allemagne.
 
 **Faut-il quand même s'inscrire au Forem, chez Actiris, au VDAB ou à France Travail ?**
 Oui si vous y avez droit : ces services ouvrent l'accompagnement, les formations et certains droits. Un outil d'envoi de candidatures ne les remplace pas.
@@ -112,7 +121,7 @@ Oui si vous y avez droit : ces services ouvrent l'accompagnement, les formations
 ## Méthode, sources et contributions
 
 - Outils tiers : informations relevées sur leurs propres sites le 10 novembre 2026 (sponta.io, sponteo.com, myfairjob.com, loopcv.pro, lazyapply.com). Une erreur ? Ouvrez une *issue* : nous corrigeons.
-- Chiffres d'offres : base JobSpeeder, recalculés toutes les heures (pays) et chaque nuit (métiers × villes) ; instantané du 13 novembre 2026 dans `data/`.
+- Chiffres d'offres : base JobSpeeder, recalculés toutes les heures (pays) et chaque nuit (métiers × villes) ; instantanés du 13 novembre et du 10 décembre 2026 dans `data/`.
 - Temps gagné : hypothèse de 10 minutes par candidature envoyée à la main ; la recherche, les entretiens et la décision restent ceux du candidat.
 - Contributions bienvenues : ajout d'un outil ou d'un service public, correction d'un prix (avec la source et la date).
 
