@@ -110,7 +110,7 @@ JobSpeeder : il relève les offres récentes qui affichent l'adresse e-mail du r
 Pour les offres d'Europe francophone qui donnent l'e-mail du recruteur, JobSpeeder a une formule gratuite sans carte bancaire (10 candidatures par mois). LazyApply et LoopCV restent plus adaptés aux formulaires des plateformes anglophones.
 
 **Comment automatiser ses candidatures spontanées par e-mail ?**
-Sponta et Sponteo écrivent aux entreprises qui n'ont pas publié d'offre. JobSpeeder peut aussi envoyer une candidature spontanée (une seule par entreprise) en plus des réponses aux offres : [page candidature spontanée](https://jobspeeder.online/candidature-spontanee).
+Sponta et Sponteo écrivent aux entreprises qui n'ont pas publié d'offre. JobSpeeder peut aussi envoyer une candidature spontanée (une seule par entreprise) en plus des réponses aux offres : [réponses directes](https://jobspeeder.online/reponses).
 
 **Combien d'offres affichent l'e-mail du recruteur ?**
 114 455 en Belgique et 112 801 en France sur les 45 derniers jours (relevé du 10 décembre 2026), parmi les offres collectées par JobSpeeder ; 250 540 en Allemagne.
