@@ -109,6 +109,7 @@ Par métier, part (et nombre) des employeurs qui ont recruté ce métier dans l'
 - [Test de CV gratuit par métier](https://jobspeeder.online/outils/test-cv-metier) — compare votre CV aux mots-clés des offres réelles d'un métier, dans le navigateur, sans inscription.
 - [Europass](https://europass.europa.eu) — modèle de CV européen et description des compétences.
 - [Relancer un recruteur : quand, comment, 3 modèles](https://jobspeeder.online/blog/relancer-recruteur-apres-candidature).
+- [mon-cv-ia.fr](https://mon-cv-ia.fr/) — relit le CV phrase par phrase, l'ajuste à une offre et l'exporte en PDF lisible par les logiciels de recrutement (ATS) ; offre gratuite sans compte, Pack Pro à 9,90 € (paiement unique).
 
 ## Données et baromètres
 
